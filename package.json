@@ -1,0 +1,19 @@
+{
+  "name": "saucedemo-gorest-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test:ui": "cucumber-js --require-module @babel/register --require steps/ui/**/*.js features/ui",
+    "test:api": "cucumber-js --require-module @babel/register --require steps/api/**/*.js features/api",
+    "test:all": "npm run test:ui && npm run test:api"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^8.0.0",
+    "axios": "^1.5.0",
+    "dotenv": "^16.0.0",
+    "playwright": "^1.37.0",
+    "chai": "^4.3.7"
+  },
+  "devDependencies": {
+    "@babel/register": "^7.22.5"
+  }
+}
